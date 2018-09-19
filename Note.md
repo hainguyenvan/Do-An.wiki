@@ -8,3 +8,5 @@
 ## Tài liệu tham khảo
 * https://www.quora.com/How-can-blockchain-smart-contracts-be-used-in-e-commerce
 * https://medium.com/@fabiojose/build-a-smart-contract-to-sell-goods-6cf73609d25
+* https://medium.com/coinmonks/ethereum-land-marketplace-dapp-tutorial-part-1-create-and-deploy-a-smart-contract-351bc0d62be2
+* https://media.consensys.net/the-purchase-and-sale-of-real-property-on-ethereum-55bdc289a7b5
