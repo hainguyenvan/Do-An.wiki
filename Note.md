@@ -2,6 +2,12 @@
 * Trả lời mail của Thầy Trung
 * Nghiên cứu cách apply smart contracts vào thương mại điện tử
 * Tìm xem có code nào về thương mại điện tử không
+## Nghiệp vụ bài toán
+### Quy trình của bài toán
+* Sản xuất -> Vận chuyển -> Phân phối -> Bán lẻ -> Tiêu dùng
+* Người sản xuất sẽ là người nhập các thông tin về sản phẩm
+### Tác nhân tham gia hệ thống
+* 
 ## Code
 * https://github.com/Laracommerce/laracom
 * https://github.com/Laracommerce/laracom
