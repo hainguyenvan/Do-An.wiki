@@ -11,4 +11,8 @@
 * https://medium.com/coinmonks/ethereum-land-marketplace-dapp-tutorial-part-1-create-and-deploy-a-smart-contract-351bc0d62be2
 * https://media.consensys.net/the-purchase-and-sale-of-real-property-on-ethereum-55bdc289a7b5
 * https://medium.com/coinmonks/smart-contracts-how-to-transfer-ether-ba464ec005c6
+
+## Truy xuất ngồn gốc thực phẩm
 * https://dzone.com/articles/implementing-a-simple-smart-contract-for-asset-tra
+* https://www.youtube.com/watch?v=_xRfPqWjg24
+* https://ichecksale.com/bai-viet/cong-nghe-blockchain-ung-dung-trong-truy-xuat-nguon-goc-nong-san-nhu-the-nao-39434
