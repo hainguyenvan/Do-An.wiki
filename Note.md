@@ -7,7 +7,10 @@
 * Sản xuất -> Vận chuyển -> Phân phối -> Bán lẻ -> Tiêu dùng
 * Người sản xuất sẽ là người nhập các thông tin về sản phẩm
 ### Tác nhân tham gia hệ thống
-* 
+* Đơn vị sản xuất
+* Đơn vị vận chuyển
+* Đơn vị phân phối
+* Đơn vị bán lẻ
 ## Code
 * https://github.com/Laracommerce/laracom
 * https://github.com/Laracommerce/laracom
