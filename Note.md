@@ -16,8 +16,14 @@
 
 ## Thiết kế hệ thống
 ### Goods
+* id
 * name
 * dsc
+### AssetTracker
+* mapping(id => mapping(uint => string)) Đơn vị sản xuất
+* mapping(id => mapping(uint => string)) Đơn vị vận chuyển
+* mapping(id => mapping(uint => string)) Đơn vị phân phối
+* mapping(id => mapping(uint => string)) Đơn vị bán lẻ
 
 ## Code
 * https://github.com/Laracommerce/laracom
