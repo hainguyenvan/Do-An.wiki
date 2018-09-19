@@ -27,6 +27,7 @@
 ### Phần code admin
 * API: sử dụng nodejs
 * DB: MySQL
+> Sử dụng docker để deploy mysql + phpadmin
 * Admin: https://github.com/akveo/ngx-admin
 #### Thiết kể data base
 #### Sử dụng ng-admin để code thằng admin
