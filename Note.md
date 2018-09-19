@@ -14,6 +14,11 @@
 ### Phân tích nghiệp vụ
 * Nhà quản lý chuỗi sẽ tạo tài khoản cho các tác nhân tham gia vào hệ thống
 
+## Thiết kế hệ thống
+### Goods
+* name
+* dsc
+
 ## Code
 * https://github.com/Laracommerce/laracom
 * https://github.com/Laracommerce/laracom
