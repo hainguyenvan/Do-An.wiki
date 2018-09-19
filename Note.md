@@ -27,6 +27,7 @@
 ### Phần code admin
 * API: sử dụng nodejs
 * DB: MySQL
+  * ORM: https://github.com/dresende/node-orm2
 > Sử dụng docker để deploy mysql + phpadmin
 * Admin: https://github.com/akveo/ngx-admin
 #### Thiết kể data base
