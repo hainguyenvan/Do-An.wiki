@@ -2,6 +2,9 @@
 * Trả lời mail của Thầy Trung
 * Nghiên cứu cách apply smart contracts vào thương mại điện tử
 * Tìm xem có code nào về thương mại điện tử không
+## Bài toán
+* Chỉ quản lý việc truy xuất nguồn gốc của thực phẩm, chứ không quản lý vận hành cả chuỗi cung ứng
+
 ## Nghiệp vụ bài toán
 ### Quy trình của bài toán
 * Sản xuất -> Vận chuyển -> Phân phối -> Bán lẻ -> Tiêu dùng
