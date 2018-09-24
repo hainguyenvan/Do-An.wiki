@@ -4,6 +4,7 @@
 * Tìm xem có code nào về thương mại điện tử không
 ## Bài toán
 * Chỉ quản lý việc truy xuất nguồn gốc của thực phẩm, chứ không quản lý vận hành cả chuỗi cung ứng
+* 24-25/09: Code web để có thể clear được bài toán
 
 ## Nghiệp vụ bài toán
 ### Quy trình của bài toán
