@@ -40,4 +40,7 @@
 #### Lịch sử cập nhật
 * Hiển thị lịch sử cập nhật chứng chỉ
 ### Hỗ trợ
-
+* Thêm thông tin người hỗ trợ
+* Xem thông tịn chi tiết người hỗ trợ
+* Cập nhật thông tin người hỗ trợ
+* Xóa người hỗ trợ
