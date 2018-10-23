@@ -68,3 +68,22 @@
 * Hiển thị thông tin đã cập nhật của chứng chỉ
 
 ## Teacher
+### Danh sách sinh viên
+* Xem thông tin chi tiết của sinh viên
+### Quản lý lớp học
+#### Danh sách lớp học
+* Xem danh các lớp học hiện có
+#### Quản lý đào tạo
+* Xem danh sách sinh viên của một lớp
+### Chứng chỉ
+#### Danh mục chứng chỉ
+* Xem các danh mục chứng chỉ
+#### Danh sách chứng chỉ
+* Xem thông tin chứng chỉ mới cập nhật
+* Xem thông tin chứng chỉ đã phát hành
+#### Lịch sử cập nhật
+* Hiển thị thông tin đã cập nhật của chứng chỉ
+
+## Student
+* Tra cứu thông tịn chứng chỉ
+* Tra cứu lịch sử cập nhật chứng chỉ
