@@ -45,5 +45,26 @@
 * Cập nhật thông tin người hỗ trợ
 * Xóa người hỗ trợ
 
+
 ## Publicer
+### Danh sách sinh viên
+* Xem thông tin chi tiết của sinh viên
+### Quản lý lớp học
+#### Danh sách lớp học
+* Xem danh các lớp học hiện có
+#### Quản lý đào tạo
+* Xem danh sách sinh viên của một lớp
+### Chứng chỉ
+#### Danh mục chứng chỉ
+* Xem các danh mục chứng chỉ
+#### Danh sách chứng chỉ
+* Thêm chứng chỉ
+* Xem thông tin chứng chỉ mới cập nhật
+* Xem thông tin chứng chỉ đã phát hành
+* Cập nhật chứng chỉ
+* Xóa chứng chỉ
+* Phát hành chứng chỉ
+#### Lịch sử cập nhật
+* Hiển thị thông tin đã cập nhật của chứng chỉ
+
 ## Teacher
